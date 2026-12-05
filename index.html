@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BuildBridge – Micro-internship &amp; capstone sandbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <span class="logo"></span>
+      BuildBridge
+    </div>
+
+    <nav aria-label="Main">
+      <a href="#tasks">Task board</a>
+      <a href="#team">My team</a>
+      <a href="#workspace">Workspace</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#mentor">Mentors &amp; faculty</a>
+    </nav>
+
+    <span class="user-badge">Signed in as Aritro A. · Student</span>
+  </header>
+
+  <main>
+
+    <!-- Task board -->
+    <section id="tasks" class="view">
+      <div class="hero">
+        <div>
+          <h1>Build real projects for real businesses.</h1>
+          <p>
+            Join a student team, ship a small task for a local business, and
+            finish with a verified case study for your resume.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-accent" data-toast="Posted (preview only). Clients review it before it goes live.">
+              Post a task as a business
+            </button>
+            <a class="btn btn-dark" href="#team">See my team</a>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div><b>48</b><span>local businesses</span></div>
+          <div><b>312</b><span>student builders</span></div>
+          <div><b>96</b><span>verified case studies</span></div>
+        </div>
+      </div>
+
+      <details class="scoping-helper">
+        <summary>Business view: scoping helper for new tasks</summary>
+
+        <div class="form">
+          <label>
+            Task title
+            <input value="Landing page for our bakery">
+          </label>
+
+          <label>
+            Task type
+            <select>
+              <option>Landing page</option>
+              <option>Data cleaning</option>
+              <option>Spreadsheet automation</option>
+            </select>
+          </label>
+
+          <label class="form-wide">
+            What do you need?
+            <textarea rows="2">We need a simple page with our menu, hours and an order button.</textarea>
+          </label>
+
+          <div class="form-wide card">
+            <h3>Suggested scope</h3>
+            <label class="check-item">
+              <input type="checkbox" checked>
+              <span>Responsive 1-page site (mobile + desktop)</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" checked>
+              <span>Menu section with 12 items and photos</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" checked>
+              <span>Acceptance: loads in under 3 s, passes accessibility check</span>
+            </label>
+            <p class="muted">
+              Estimated size: 2 sprints · Beginner · Up to 2 revision rounds · NDA &amp; IP template attached
+            </p>
+          </div>
+        </div>
+      </details>
+
+      <div class="chips" role="group" aria-label="Filter by level">
+        <button class="chip active" data-filter="all">All levels</button>
+        <button class="chip" data-filter="Beginner">Beginner</button>
+        <button class="chip" data-filter="Intermediate">Intermediate</button>
+        <button class="chip" data-filter="Advanced">Advanced</button>
+      </div>
+
+      <div class="grid">
+        <article class="card task" data-level="Beginner">
+          <h3>Landing page for a bakery</h3>
+          <p class="muted">Mishti Corner Bakery</p>
+          <p>One-page site with menu, hours and an order button.</p>
+          <span class="tag role-frontend">Frontend</span>
+          <span class="tag role-ux">UI/UX</span>
+          <span class="tag tag-green">Beginner</span>
+          <span class="tag tag-yellow">2 sprints</span>
+          <div class="task-meta">
+            <span>12 students interested</span>
+            <span>Starts 8 Dec</span>
+          </div>
+          <p><button class="btn btn-primary" data-toast="Request sent. You’ll be matched to a team.">Join a team</button></p>
+        </article>
+
+        <article class="card task" data-level="Intermediate">
+          <h3>Clean a patient-visit dataset</h3>
+          <p class="muted">GreenLeaf Clinic</p>
+          <p>Fix duplicates and date formats, then build a monthly summary.</p>
+          <span class="tag role-data">Data</span>
+          <span class="tag role-backend">Backend</span>
+          <span class="tag tag-green">Intermediate</span>
+          <span class="tag tag-yellow">3 sprints</span>
+          <div class="task-meta">
+            <span>7 students interested</span>
+            <span>Starts 10 Dec</span>
+          </div>
+          <p><button class="btn btn-primary" data-toast="Request sent. You’ll be matched to a team.">Join a team</button></p>
+        </article>
+
+        <article class="card task" data-level="Intermediate">
+          <h3>Automate weekly payout sheet</h3>
+          <p class="muted">Rickshaw Co-op</p>
+          <p>Replace manual copy-paste with formulas and a checking tab.</p>
+          <span class="tag role-data">Data</span>
+          <span class="tag tag-green">Intermediate</span>
+          <span class="tag tag-yellow">2 sprints</span>
+          <div class="task-meta">
+            <span>5 students interested</span>
+            <span>Starts 12 Dec</span>
+          </div>
+          <p><button class="btn btn-primary" data-toast="Request sent. You’ll be matched to a team.">Join a team</button></p>
+        </article>
+
+        <article class="card task" data-level="Advanced">
+          <h3>Volunteer sign-up portal</h3>
+          <p class="muted">Open Hands · Nonprofit track</p>
+          <p>Sign-up form, shift calendar and an admin list view.</p>
+          <span class="tag role-frontend">Frontend</span>
+          <span class="tag role-backend">Backend</span>
+          <span class="tag role-ux">UI/UX</span>
+          <span class="tag tag-green">Advanced</span>
+          <span class="tag tag-yellow">4 sprints</span>
+          <div class="task-meta">
+            <span>9 students interested</span>
+            <span>Starts 15 Dec</span>
+          </div>
+          <p><button class="btn btn-primary" data-toast="Request sent. You’ll be matched to a team.">Join a team</button></p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- My team -->
+    <section id="team" class="view" hidden>
+      <div class="page-header">
+        <div>
+          <h2>Team 7 · Mishti Corner Bakery landing page</h2>
+          <p class="muted">Matched by complementary roles and overlapping free time.</p>
+        </div>
+        <span class="tag tag-green">Team formed</span>
+      </div>
+
+      <div class="two-column">
+        <div class="card">
+          <h3>Members</h3>
+
+          <div class="list-row">
+            <span class="avatar role-frontend">RR</span>
+            <div class="row-main">
+              <b>Ridwan R.</b> · Frontend
+              <p class="muted">Free Sun–Thu, 6–9 pm · Intermediate</p>
+            </div>
+            <span class="fit-badge">92% fit</span>
+          </div>
+
+          <div class="list-row">
+            <span class="avatar role-backend">AA</span>
+            <div class="row-main">
+              <b>Aritro A. (you)</b> · Backend
+              <p class="muted">Free Sun–Thu, 7–10 pm · Beginner</p>
+            </div>
+            <span class="fit-badge">88% fit</span>
+          </div>
+
+          <div class="list-row">
+            <span class="avatar role-ux">NS</span>
+            <div class="row-main">
+              <b>Nazifa S.</b> · UI/UX
+              <p class="muted">Free Sat–Wed, 5–8 pm · Intermediate</p>
+            </div>
+            <span class="fit-badge">90% fit</span>
+          </div>
+
+          <div class="list-row">
+            <span class="avatar role-data">RH</span>
+            <div class="row-main">
+              <b>Raju H.</b> · Data
+              <p class="muted">Free Sun–Thu, 6–8 pm · Beginner</p>
+            </div>
+            <span class="fit-badge">85% fit</span>
+          </div>
+
+          <p class="muted">Shared free time: 3 hours on 5 days</p>
+          <div class="progress"><span class="progress-fill" style="width: 78%"></span></div>
+
+          <p>
+            <button class="btn" data-toast="Report sent to your mentor. A replacement can be suggested.">
+              Report an issue or request a replacement
+            </button>
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Team charter</h3>
+          <label class="check-item"><input type="checkbox" checked><span>Daily check-in in chat by 8 pm</span></label>
+          <label class="check-item"><input type="checkbox" checked><span>Weekly demo on Thursday</span></label>
+          <label class="check-item"><input type="checkbox"><span>Roles and tasks agreed</span></label>
+          <label class="check-item"><input type="checkbox"><span>Everyone signed the client NDA</span></label>
+
+          <h3 class="heading-spaced">Starter kit</h3>
+          <p class="muted">Repo template, design system and “definition of done” checklist.</p>
+          <button class="btn" data-toast="Starter kit copied (preview only).">Use starter kit</button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Workspace -->
+    <section id="workspace" class="view" hidden>
+      <div class="page-header">
+        <div>
+          <h2>Sprint 2 of 3 · Landing page</h2>
+          <p class="muted">Click a card to move it to the next column.</p>
+        </div>
+
+        <div class="card timer-card">
+          <div class="muted">Sprint ends in</div>
+          <div class="timer" id="timer-display">04:12:00</div>
+          <button class="btn" id="timer-button">Start timer</button>
+        </div>
+      </div>
+
+      <div class="kanban-board" id="kanban-board"></div>
+
+      <div class="two-column">
+        <div class="card">
+          <h3>Pull request checklist</h3>
+          <p class="muted" id="pr-count"></p>
+          <label class="check-item"><input type="checkbox" class="pr-item"><span>Page works on phone and desktop</span></label>
+          <label class="check-item"><input type="checkbox" class="pr-item"><span>Images have alt text</span></label>
+          <label class="check-item"><input type="checkbox" class="pr-item"><span>No console errors</span></label>
+          <label class="check-item"><input type="checkbox" class="pr-item"><span>Teammate reviewed the code</span></label>
+          <label class="check-item"><input type="checkbox" class="pr-item"><span>Linked to the Kanban card</span></label>
+          <button class="btn btn-primary" data-toast="PR submitted to your mentor for review.">Submit for review</button>
+        </div>
+
+        <div class="card">
+          <h3>Who did what</h3>
+
+          <p class="muted">Ridwan · 14 commits</p>
+          <div class="progress"><span class="progress-fill" style="width: 80%"></span></div>
+
+          <p class="muted">Aritro · 11 commits</p>
+          <div class="progress"><span class="progress-fill" style="width: 62%"></span></div>
+
+          <p class="muted">Nazifa · 9 commits</p>
+          <div class="progress"><span class="progress-fill" style="width: 50%"></span></div>
+
+          <p class="muted">Raju · 6 commits</p>
+          <div class="progress"><span class="progress-fill" style="width: 34%"></span></div>
+
+          <p>
+            <button class="btn" data-toast="Retrospective opened: what went well, what to improve.">
+              Start sprint retrospective
+            </button>
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="view" hidden>
+      <div class="page-header">
+        <div>
+          <h2>Case study</h2>
+          <p class="muted">Public page you can link on your resume.</p>
+        </div>
+        <div>
+          <button class="btn" data-toast="Link copied (preview only).">Copy link</button>
+          <button class="btn btn-primary" data-toast="Export started (preview only).">Export case study</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="verified-badge">✔ Verified by BuildBridge</span>
+        <h1 class="case-title">Landing page for Mishti Corner Bakery</h1>
+        <p class="muted">Aritro A. · Backend · Team 7 · 3 sprints · Completed 28 Nov 2026</p>
+
+        <div class="stat-grid">
+          <div><b>3</b>sprints</div>
+          <div><b>4</b>team members</div>
+          <div><b>11</b>PRs merged</div>
+          <div><b>5/5</b>client rating</div>
+        </div>
+
+        <div class="two-column">
+          <div>
+            <h3>What we built</h3>
+            <p>
+              A responsive one-page site with menu, hours and an order button.
+              The bakery now takes orders by phone link and WhatsApp.
+            </p>
+
+            <h3 class="heading-spaced">My contribution</h3>
+            <p>
+              Order form handling, page speed fixes and 11 reviewed pull requests
+              (confirmed from the team repository).
+            </p>
+
+            <blockquote>
+              The team delivered on time and explained everything clearly.
+              <br>
+              <span class="muted">Client rating 5/5 · Farida Khan, owner</span>
+            </blockquote>
+
+            <span class="tag">Responsive UI</span>
+            <span class="tag">Code review</span>
+            <span class="tag">Agile sprints</span>
+            <span class="tag">Client communication</span>
+          </div>
+
+          <div>
+            <h3>Verify this page</h3>
+            <div class="qr-placeholder" role="img" aria-label="QR code placeholder"></div>
+            <p class="muted">buildbridge.app/verify/BW-2041</p>
+            <p class="muted">Mentor: Imran K. · Peer rating 4.8/5</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Mentors & faculty -->
+    <section id="mentor" class="view" hidden>
+      <div class="page-header">
+        <div>
+          <h2>Mentors &amp; faculty</h2>
+          <p class="muted">Review milestones and track progress for course credit.</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Milestone reviews</h3>
+          <div class="list-row">
+            <div class="row-main">Kickoff · Team 7</div>
+            <span class="tag tag-green">Done</span>
+          </div>
+          <div class="list-row">
+            <div class="row-main">Midpoint demo · Team 7</div>
+            <span class="tag tag-green">Done</span>
+          </div>
+          <div class="list-row">
+            <div class="row-main">Final demo · Team 7</div>
+            <span class="tag tag-yellow">Due Thu</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Course dashboard</h3>
+          <p class="muted">CSE 4200 · 12 teams</p>
+          <div class="progress"><span class="progress-fill" style="width: 67%"></span></div>
+          <p class="muted">8 teams on track · 3 at risk · 1 done</p>
+          <button class="btn" data-toast="Rubric opened (preview only).">Open grading rubric</button>
+        </div>
+
+        <div class="card">
+          <h3>Learning support</h3>
+          <p class="muted">Skill gap spotted: Git branching. Try a 20-minute guide before Sprint 3.</p>
+          <button class="btn" data-toast="Guide opened (preview only).">Open guide</button>
+        </div>
+
+        <div class="card">
+          <h3>Community gallery</h3>
+          <p class="muted">Browse completed projects and badges from other teams.</p>
+          <button class="btn" data-toast="Gallery opened (preview only).">Browse gallery</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
