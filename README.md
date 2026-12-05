@@ -6,6 +6,8 @@ BuildBridge connects local startups and small businesses with university student
 
 Team: **MohaShunyo**
 
+**Live site:** <https://aritrooooo.github.io/BuildBridge/>
+
 > **Round 1 submission:** this is a static front-end mockup. There is no backend, no database and no AI code, and every name and number on the pages is sample data.
 
 ## Features shown in the mockup
@@ -27,27 +29,6 @@ Team: **MohaShunyo**
 ├── script.js    # tab switching, filters, Kanban board, timer, checklist
 └── README.md
 ```
-
-## Run it locally
-
-No build step or dependencies. Keep the three files in the same folder and open `index.html` in a browser.
-
-To serve it on a local address instead, run this in the project folder:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
-
-## Deploy with GitHub Pages
-
-1. Push the files to a GitHub repository, with `index.html` at the root.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select your main branch and the `/ (root)` folder, then save.
-4. After a minute or two the site is live at `https://<your-username>.github.io/<repository-name>/`.
-
-The site also works on Netlify or Vercel by dropping the folder in.
 
 ## Built with
 
